@@ -9,10 +9,19 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
+
+## PROCEDURE:
+
+## STEP-1:
+Open fusion 360.
 
 ## STEP-2:  Select the Sketch Plane
  Select the TOP (XY) Plane
+
+ <img width="748" height="507" alt="image" src="https://github.com/user-attachments/assets/988ee05a-a14d-4047-b5b7-910a69bfde1a" />
+ 
+
 
 ## STEP-3: Create a Sketch 
 1.  Select Sketch > Rectangle > Center Rectangle.
@@ -22,11 +31,18 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 5.  Select Sketch > Arc > Center point arc.
 6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
 7.  Type the Tab button and enter the values R 18mm
+
+<img width="747" height="522" alt="image" src="https://github.com/user-attachments/assets/8d9fb979-e176-487b-bca1-2c0c85d8764c" />
+
+
 8.  Select Sketch > circle > Center point circle.
 9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
 10. Type the Tab button and enter the values dia 16mm
 11. Click again to place the sketch.
 12. Click Finish Sketch after completing.
+
+<img width="743" height="501" alt="image" src="https://github.com/user-attachments/assets/2359efea-7865-408f-9d6d-3fcf2db0601c" />
+
 
 ## STEP-4: Extrude Sketch in XY Plane
 1.	Select Extrude.
@@ -34,6 +50,10 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3.	Click again to place the value.
 4.	Type in the value of 8mm. 
 5.	Press ENTER to accept the value.
+
+
+<img width="1247" height="921" alt="Screenshot 2026-12-06 111959" src="https://github.com/user-attachments/assets/8f25dd1f-fd56-4799-88e9-5448bb3a3585" />
+
 
 ## STEP-5:  Start the sketch command
    Select Sketch > Create Sketch.
@@ -48,6 +68,11 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
 5.	Click again to place the RECTANGLE.
 6.	Click Finish Sketch after completing.
+
+<img width="1247" height="921" alt="Screenshot 2026-12-06 111959" src="https://github.com/user-attachments/assets/3752adeb-27f3-464c-9ddf-a6e082580be3" />
+
+
+
 
 ## STEP-8:  Extrude RECTANGLE 
 1.	Select Extrude.
@@ -64,6 +89,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 5.	Click again to place the TRIANGLE.
 6.	Click Finish Sketch after completing.
 
+<img width="1472" height="843" alt="Screenshot 2026-12-06 112317" src="https://github.com/user-attachments/assets/78799a86-fd7f-4aa3-bbc7-2afe9fff4235" />
+
+
 ## STEP-10:  Extrude TRIANGLE
 1.	Select Extrude.
 2.	Select the TRIANGLE sketch.
@@ -78,6 +106,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
 5.	Click again to place the polygon.
 6.	Click Finish Sketch after completing.
+
+<img width="1480" height="830" alt="Screenshot 2026-12-06 112339" src="https://github.com/user-attachments/assets/a206d0b8-e219-46e0-81bc-f8975ba1156b" />
+
 
 ## STEP-12: Extrude PENTAGON
 1.	Select Extrude.
@@ -94,6 +125,10 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 5.	Click again to place the circle.
 6.	Click Finish Sketch after completing.
 
+<img width="1465" height="827" alt="Screenshot 2026-12-06 112356" src="https://github.com/user-attachments/assets/91318604-ba71-4dde-bcfb-e5d5c0781640" />
+
+
+
 ## STEP-14:  Extrude CIRCLE 
 1.	Select Extrude.
 2.	Select the pentogan sketch.
@@ -101,10 +136,17 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4.	Type in the value of 10mm on both side. 
 5.	Press ENTER to accept the value.
 
+<img width="751" height="572" alt="Screenshot 2026-12-06 111341" src="https://github.com/user-attachments/assets/eb115ceb-ebf4-4159-b9d5-ce683553f6e0" />
+
+
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
+<img width="747" height="451" alt="image" src="https://github.com/user-attachments/assets/6e283ef7-422b-48d7-8d19-ae65e15fa194" />
+
 
 Output:
+
+<img width="722" height="515" alt="image" src="https://github.com/user-attachments/assets/0120b72d-de60-474e-a966-5e378663ff79" />
+
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
